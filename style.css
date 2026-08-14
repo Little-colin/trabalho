@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+        
+header {
+    background-color: #eee;;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.botao-cadastrar { background-color: #28a745; } 
+.botao-listar { background-color: #17a2b8; }    
+.botao-atualizar { background-color: #ffc107; color: black; } 
+.botao-excluir { background-color: #dc3545; }  
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 50%;
+}
+th {
+    border: 1px solid;
+    padding: 10px;
+}
+
+footer {
+    margin-top: 40px;
+    background-color: #eee;
+    padding: 15px;
+}
